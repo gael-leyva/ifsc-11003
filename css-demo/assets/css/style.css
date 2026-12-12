@@ -35,7 +35,7 @@ html {
 /* utility styles */
 .container{
   width:80vw;
-  max_width:992px;
+  max-width:992px;
   margin: 40px auto;
 }
 
@@ -92,7 +92,8 @@ header.primary p.subtitle{
 }
 
 header.primary nav{
-  
+  list-style-type:none;
+  padding:0;
 }
 
 header.primary nav ul{
@@ -201,10 +202,6 @@ border-bottom:1px solid #c0c0c0;
   background-color: #3b638b;
   color:#fff;
   text-shadow:1px 1px #000;
-}
-
-#practice cite{
-
 }
 
 aside[aria-label="Sidebar"]{
